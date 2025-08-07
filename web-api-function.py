@@ -2,7 +2,7 @@ import requests
 # pedir un numero al usuario
 def number():
     number = input("Ingrese un número: ")
-    print("Número ingresado:", number)
+    print("Número ingresado: ", number)
     return number
 
 
